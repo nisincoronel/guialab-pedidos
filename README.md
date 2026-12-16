@@ -17,17 +17,6 @@ PWA educativa de Espacio Guía para practicar lectura e interpretación preanal�
 - El alumno abre el enlace sin tener que crear una cuenta, ve la orden simulada y completa área, muestra, tubo/aditivo, preparación y observaciones.
 - La entrega queda guardada en Supabase. El docente puede abrir cada entrega, comparar respuesta y clave esperada, asignar puntaje por determinación y publicar una nota promedio y devolución general.
 
-## Instalación desde cero en GitHub
-
-1. Reemplazá los archivos del repositorio por **todo el contenido** de esta carpeta.
-2. Conservá `config.js` con la URL y la clave pública publishable/anon del proyecto Supabase.
-3. En Supabase SQL Editor, ejecutá las migraciones históricas solo si todavía no están aplicadas, en orden 1.2, 1.3, 1.4, 1.5 y 1.6.
-4. Ejecutá `migration_1_7.sql` después de 1.6 para crear el generador. Luego ejecutá `migration_1_8.sql` para habilitar la corrección docente, `migration_1_9.sql` para los códigos de seguimiento, `migration_1_10.sql` para las comisiones individuales y `migration_1_11.sql` para habilitar la eliminación de pedidos y comisiones. Finalmente ejecutá `migration_1_12.sql` para agregar el registro general de calificaciones y la nota presencial.
-5. En Supabase Authentication > Providers, mantené habilitado Email para el acceso docente. No hace falta habilitar cuentas anónimas para abrir pedidos generados por enlace.
-6. Publicá GitHub Pages y recargá el sitio con Ctrl+Shift+R.
-
-**Importante:** si ya ejecutaste `migration_1_7.sql` en tu proyecto, no la repitas: ejecutá únicamente `migration_1_8.sql`. Si todavía no aplicaste la 1.7, ejecutá primero la 1.7 y después la 1.8. No repitas las migraciones históricas ni ninguna migración que ya hayas aplicado.
-
 ## Registro de calificaciones y nota presencial
 
 - En el panel Generador, el botón **Descargar todas las calificaciones (CSV)** exporta todas las entregas de pedidos compartidos e individuales del docente. Incluye nombre, actividad, modalidad, fecha, estado, nota del pedido, nota presencial, código y devolución.
