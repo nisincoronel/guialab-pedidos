@@ -1,4 +1,4 @@
-const CACHE="guialab-pedidos-v2-1-8-repaso";
+const CACHE="guialab-pedidos-v2-2-0-repaso-160-final";
 const FILES=["./","./index.html","./selector-examen.html","./repaso-aula.html","./styles.css","./app.js","./config.js","./determinaciones.json","./manifest.json","./logo-mark.png","./logo-guialab.png","./logo-formacion.png", "./pedido-portada.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("guialab-pedidos-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
