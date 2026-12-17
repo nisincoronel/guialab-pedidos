@@ -161,3 +161,7 @@ Los datos del selector se guardan localmente en el navegador (`localStorage`); n
 - Los enlaces directos `?pedido=` abren primero una pantalla de identificación.
 - Los pedidos generados muestran una plantilla educativa con identificación de material didáctico y advertencia de no validez como pedido real.
 - No requiere migraciones SQL nuevas.
+
+
+## Versión 2.1.5
+- La portada principal ahora utiliza la imagen original del modelo de pedido educativo aportada por el usuario (`pedido-portada.png`), sin recrearla ni modificar su contenido.
